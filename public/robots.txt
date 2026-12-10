@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ВАШ_ЛОГІН.github.io/plush-it/sitemap.xml
