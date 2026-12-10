@@ -4,7 +4,7 @@ Plush IT — Інтернет-магазин плюшевих іграшок
 Застосунок розроблено на основі компонентного підходу бібліотеки **React** та збирача **Vite**.
 
 Посилання на опублікований сайт
-[https://ВАШ_ЛОГІН.github.io/plush-it/](https://ВАШ_ЛОГІН.github.io/plush-it/)
+[https://ВАШ_ЛОГІН.github.io/plush-it/](https://sunwukguk.github.io/Plush-it/)
 
 
 
@@ -28,5 +28,5 @@ Plush IT — Інтернет-магазин плюшевих іграшок
 Локальний запуск проєкту
 1. Клонувати репозиторій:
    ```bash
-   git clone https://github.com/ВАШ_ЛОГІН/plush-it.git
+   git clone https://https://sunwukguk.github.io/Plush-it/.git
    cd plush-it
