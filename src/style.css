@@ -1,0 +1,118 @@
+:root {
+    --color-bg: #2C2A2A;
+    --color-header-bg: #222020;
+    --color-card-bg: #353232;
+    --color-border: #444040;
+    --color-text: #FFFFFF;
+    --color-accent: #EF3636;
+    --color-accent-hover: #D62828;
+    --color-muted: #FFE9E6;
+
+    --bs-body-bg: #2C2A2A;
+    --bs-body-color: #FFFFFF;
+    --bs-body-font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+}
+
+h1, h2, h3, .logo-text, .section-title {
+    font-family: 'Fredoka', cursive, sans-serif;
+    letter-spacing: 0.5px;
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.text-accent {
+    color: var(--color-accent) !important;
+}
+
+.text-secondary-custom {
+    color: var(--color-muted) !important;
+    opacity: 0.85;
+}
+
+.btn-primary {
+    --bs-btn-bg: #EF3636;
+    --bs-btn-border-color: #EF3636;
+    --bs-btn-hover-bg: #D62828;
+    --bs-btn-hover-border-color: #D62828;
+    --bs-btn-border-radius: 25px;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(239, 54, 54, 0.4);
+}
+
+.site-navbar, 
+.site-footer {
+    background-color: var(--color-header-bg) !important;
+    border-color: var(--color-border) !important;
+}
+
+.navbar-nav .nav-link {
+    color: #FFFFFF !important;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.footer-link:hover {
+    color: var(--color-accent) !important;
+}
+
+.footer-link {
+    color: var(--color-muted);
+}
+
+.product-card {
+    background-color: var(--color-card-bg);
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--color-accent);
+}
+
+.card-img-wrap {
+    background-color: rgba(255, 255, 255, 0.03);
+    height: 240px;
+}
+
+.card-img-wrap img {
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.search-input {
+    background-color: var(--color-header-bg);
+    border: 1px solid var(--color-border);
+    color: #FFFFFF;
+    border-radius: 25px;
+    padding: 10px 20px;
+}
+
+.search-input::placeholder {
+    color: rgba(255, 233, 230, 0.5);
+}
+
+.search-input:focus {
+    background-color: var(--color-header-bg);
+    border-color: var(--color-accent);
+    color: #FFFFFF;
+    box-shadow: 0 0 0 0.25rem rgba(239, 54, 54, 0.25);
+}
